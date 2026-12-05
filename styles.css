@@ -1,0 +1,43 @@
+@import url('https://fonts.cdnfonts.com/css/ocr-a-std');
+
+:root {
+    --mgen-color: #14bbe4;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: black;
+}
+
+a:link{
+    color: var(--mgen-color);
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: black;
+  color:white;
+  line-height: 1.5;
+}
+
+h1 {
+    font-family: "OCR A Extended", "OCR A Std", "Courier New", monospace;
+    color: var(--mgen-color);
+}
+
+h2 {
+    background-color: var(--mgen-color);
+    border: 2px solid var(--mgen-color);
+    color:black;
+    font-family: "OCR A Extended", "OCR A Std", "Courier New", monospace;
+    padding: 15px;
+}
+
+sup {
+      line-height: 0;
+}
+
+footer {
+    font-family: Arial, Helvetica, sans-serif;
+    border-top: 2px solid white;
+}
